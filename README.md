@@ -1,6 +1,6 @@
 # UK Policy Econometrics (2015–2024)
 
-**Author:** Joshua Adebayo — Policy Researcher | Policy Analyst | Policy Data Analyst (London, UK)
+**Author:** Joshua Adebayo — Policy Researcher | Policy Analyst | Policy Data Analyst | Policy And Service Transformation Analyst (London, UK)
 
 ## Overview
 Reproducible R econometrics pipeline examining cross-sectoral policy spillovers across English local authorities (2015–2024), integrating open-access ONS, OHID Fingertips, MHCLG, and DWP Stat-Xplore datasets.
